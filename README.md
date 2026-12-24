@@ -5,13 +5,15 @@
 We answer the eleven-vertex question of Khan, Hayat and Haidar (arXiv:2612.29991v1, Remark 7.4, p. 26) in the negative by counting disjoint pairs in a minimum generator. If the join of a graph with one vertex admits a 4-adjacency generator, an increase of more than four in 4-adjacency dimension requires at least twelve vertices before the join. The graph H₄,₄ of Khan, Hayat and Haidar attains this minimum. At order twelve we prove that four vertices of degree nine determine a unique partition into triples. An exhaustive enumeration using this partition gives exactly 96 counterexamples up to isomorphism.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25551926](https://doi.org/10.5281/zenodo.25551926)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25551924](https://doi.org/10.5281/zenodo.25551924)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [least-order-additive-four-joins](https://mathesis-omega-research.apps.chrono-ai.fun/papers/least-order-additive-four-joins?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The least order in Khan, Hayat and Haidar's question on the additive four bound for joins. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/least-order-additive-four-joins?version=2
+Haobo Ma, Wenlin Zhang (2026). The least order in Khan, Hayat and Haidar's question on the additive four bound for joins. Mathesis, version 2. https://doi.org/10.5281/zenodo.25551926
 
 ## Statement progress
 
