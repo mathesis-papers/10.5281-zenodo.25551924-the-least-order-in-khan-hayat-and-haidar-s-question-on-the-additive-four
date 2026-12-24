@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 64479,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "aae9e329617a9d0bec9b6305776adde54ea1c093092b62414d9a7c54587055be",
+      "sha256": "aae9e329617a9d0bec9b6305776adde54ea1c093092b62414d9a7c54587055be"
+    },
+    "source": {
+      "bytes": 10749,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "7e79cc88bcbd43154941e5c5e4b1177e3ab8d88b077fffe0eb33c363e28547c1",
+      "sha256": "7e79cc88bcbd43154941e5c5e4b1177e3ab8d88b077fffe0eb33c363e28547c1"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the eleven-vertex question of Khan, Hayat and Haidar (arXiv:2612.29991v1, Remark 7.4, p. 26) in the negative by counting disjoint pairs in a minimum generator. If the join of a graph with one vertex admits a 4-adjacency generator, an increase of more than four in 4-adjacency dimension requires at least twelve vertices before the join. The graph H₄,₄ of Khan, Hayat and Haidar attains this minimum. At order twelve we prove that four vertices of degree nine determine a unique partition into triples. An exhaustive enumeration using this partition gives exactly 96 counterexamples up to isomorphism.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "27925aa094ab40ccf8220b9c1bb989aa77e06c17",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/27925aa094ab40ccf8220b9c1bb989aa77e06c17/D5/S3/Combinatorics/Graph/Distances/JoinAdjacencyDimensionMinimum.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 64479,
+      "sha256": "aae9e329617a9d0bec9b6305776adde54ea1c093092b62414d9a7c54587055be",
+      "url": "/api/v1/collected-papers/least-order-additive-four-joins/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T00:36:08.713303292Z",
+    "record": "least-order-additive-four-joins",
+    "repository_name": "10.5281-zenodo.25551924-the-least-order-in-khan-hayat-and-haidar-s-question-on-the-additive-four",
+    "source": {
+      "bytes": 10749,
+      "sha256": "7e79cc88bcbd43154941e5c5e4b1177e3ab8d88b077fffe0eb33c363e28547c1",
+      "url": "/api/v1/collected-papers/least-order-additive-four-joins/files/source?version=2"
+    },
+    "title": "The least order in Khan, Hayat and Haidar's question on the additive four bound for joins",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T00:36:08.713303292Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "least-order-additive-four-joins"
+  }
+}

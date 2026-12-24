@@ -1,0 +1,288 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The least order in Khan, Hayat and Haidar's question on the additive four bound for joins},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Adjacency dimension; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\DeclareMathOperator{\adim}{adim}
+\title{The least order in Khan, Hayat and Haidar's question\\
+on the additive four bound for joins}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small and ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer the eleven-vertex question of Khan, Hayat and Haidar
+(arXiv:2612.29991v1, Remark~7.4, p.~26) in the negative by counting
+disjoint pairs in a minimum generator.
+If the join of a graph with one vertex admits a $4$-adjacency generator,
+an increase of more than four in $4$-adjacency dimension requires at
+least twelve vertices before the join.
+The graph $H_{4,4}$ of Khan, Hayat and Haidar attains this minimum.
+At order twelve we prove that four vertices of degree nine determine a
+unique partition into triples. An exhaustive enumeration using this
+partition gives exactly $96$ counterexamples up to isomorphism.
+\end{abstract}
+
+\section{The order question}
+
+Khan, Hayat and Haidar \cite[Remark~7.4, p.~26]{KHH} write that
+\textquotedblleft whether an $11$-vertex counterexample exists remains
+open.\textquotedblright\
+We show that the least order is twelve. A counterexample must have
+eight or more vertices in each basis and at least four further vertices.
+Equality in both counts determines all edges incident with four
+distinguished vertices.
+
+We use the conventions of \cite[p.~3]{ERR} and \cite[\S2, pp.~4--5]{KHH}.
+All graphs are finite, simple and nonempty. The adjacency distance
+$a_G(v,x)$ in a graph $G$ is $0$ if $v=x$, $1$ on an edge and $2$
+otherwise. A vertex $v$ distinguishes $x,y$ if $a_G(v,x)\ne a_G(v,y)$.
+For a positive integer $k$, a \emph{$k$-adjacency generator} contains
+at least $k$ distinguishers for each pair of distinct vertices.
+A minimum such set is a \emph{basis}, and its size is $\adim_k(G)$,
+taken as infinity when no generator exists.
+
+Write $K_1+H$ for the join obtained by adding one universal vertex to
+$H$. For $H$ of order at least two and $K_1+H$ admitting a
+$k$-adjacency generator, Estrada-Moreno, Ram\'irez-Cruz and
+Rodr\'iguez-Vel\'azquez \cite[Conjecture~42, p.~16]{ERR} conjectured
+\[
+ \adim_k(K_1+H)\le \adim_k(H)+k .
+\]
+The search reported immediately afterwards for $k=3,4$ through order
+eleven specifies \textquotedblleft minimum degree two\textquotedblright\
+(see also \cite[Conjecture~3.59, pp.~80--81]{EM}).
+Khan, Hayat and Haidar \cite[Theorem~7.2 and Remark~7.4]{KHH} gave
+counterexamples for every $k\ge4$. For $k=4$, their unrestricted search
+through order ten and their example of order twelve left one order undecided.
+
+\begin{theorem}\label{main}
+Among nonempty finite simple graphs $H$ for which the join $K_1+H$
+with one new universal vertex admits a $4$-adjacency generator and
+$\adim_4(K_1+H)>\adim_4(H)+4$, the least order of $H$ is twelve.
+Here $\adim_4$ is the minimum size of a $4$-adjacency generator.
+\end{theorem}
+
+\newpage
+\section{Four disjoint pairs}
+
+Fix $k=4$. Set $V=V(H)$, $J=K_1+H$ and let $z$ be the new vertex. Write
+$B_x=V\setminus N_H(x)$, where $N_H(x)$ is the open neighbourhood
+of $x$. Thus $x\in B_x$. We use the join identities of
+\cite[p.~9, before Proposition~25]{ERR} and \cite[eq.~(6), p.~21]{KHH}.
+Old pairs have exactly the same distinguishers in $J$ as in $H$, since
+$z$ sees both vertices at distance one. For $z,x$ the distinguishers
+are exactly $\{z\}\cup B_x$, since every old vertex sees $z$ at distance
+one. Hence if $J$ admits a generator then $|B_x|\ge3$ for every $x$,
+and deleting $z$ from any generator of $J$ leaves a generator of $H$.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Suppose $H$ is a counterexample and take any basis $S$ of $H$.
+Put $s=|S|$. Since the full vertex set of $J$ contains a generator,
+\[
+  |V|+1\ge\adim_4(J)\ge s+5,\qquad |V\setminus S|\ge4.
+\]
+To extend $S\cup\{z\}$ to a generator of $J$, we need three old
+distinguishers for each pair $z,x$. Put
+\[
+ A_x=S\cap B_x,\qquad D=\{x\in V: |A_x|\le2\}.
+\]
+If $D$ is empty, $S\cup\{z\}$ already generates $J$. If $D=\{x\}$,
+add $3-|A_x|$ vertices from $B_x\setminus S$, possible since $|B_x|\ge3$.
+Either case gives a generator of size at most $s+4$, a contradiction.
+
+Khan, Hayat and Haidar pack the sets $A_x$ for $x\in D\setminus S$
+in the proof of \cite[Theorem~7.3(a), p.~25]{KHH}.
+To include vertices of $S$, use the observation in their proof of
+\cite[Proposition~3.4(a), p.~8]{KHH}. Every vertex of $S$ outside
+$A_x\cup A_y$ is adjacent to both $x$ and $y$. Thus for distinct
+$x,y\in D$, even if one or both belong to $S$,
+\[
+  4\le |A_x\cup A_y|\le |A_x|+|A_y|\le4.
+\]
+Equality forces the $A_x$ for $x\in D$ to be pairwise disjoint
+two-element sets. Each $x\in D$ now needs just one more distinguisher.
+Choose one vertex of $B_x\setminus S$ for each such $x$. If $|D|\le3$,
+these choices together with $S$ and $z$ give at most $s+4$ vertices.
+Hence $|D|\ge4$ and
+\[
+ s\ge2|D|\ge8,\qquad |V|\ge s+4\ge12.
+\]
+
+For attainment take $H_{4,4}$ of Khan, Hayat and Haidar
+\cite[Theorem~7.2, pp.~23--24]{KHH}. Its vertices are $(i,c)$ with
+$1\le i\le4$ and $c\in\{0,1,2\}$. Two vertices are adjacent if and
+only if their rows differ and either their columns differ or both
+columns are zero. At $k=r=4$ the cited theorem gives
+$\adim_4(H_{4,4})\le8$ and $\adim_4(K_1+H_{4,4})=13$.
+Thus this graph violates the bound, and the inequality $s\ge8$
+just proved gives equality in the first estimate.
+\end{proof}
+
+In this example $B_{(i,0)}$ is row $i$. The two nonzero columns
+form a generator \cite[proof of Theorem~7.2, p.~24]{KHH}, hence a basis
+by the lower bound above.
+We next show why the rows can be recovered from the graph alone
+in every example of minimum order. The other questions in
+\cite[Remark~7.4]{KHH}, on the exact maximum excess for a bounded
+basis size and the slopes for $k=4,5$, concern arbitrary orders and
+are outside this classification.
+
+\newpage
+\section{The partition at order twelve}
+
+\begin{proposition}\label{partition}
+Let $H$ be a finite simple graph on twelve vertices and $J=K_1+H$
+its join with one new universal vertex. Write $\adim_4$ for minimum
+$4$-adjacency generator size. The following are equivalent.
+\begin{enumerate}
+\item $J$ admits a $4$-adjacency generator and
+$\adim_4(J)>\adim_4(H)+4$.
+\item There are four vertices $x$ whose sets $B_x=V(H)\setminus N_H(x)$,
+where $N_H(x)$ is the open neighbourhood, partition $V(H)$ into triples,
+and a $4$-adjacency generator of $H$ meeting each triple in two vertices.
+\end{enumerate}
+In this case the dimensions of $H$ and $J$ are $8$ and $13$.
+The four indicated vertices are exactly the vertices of degree nine,
+so the partition is unique. Every minimum $4$-adjacency generator of
+$H$ meets each triple in two vertices.
+\end{proposition}
+
+\begin{proof}
+Assume (1) and use the notation of the proof of Theorem~\ref{main}.
+The counts force $s=8$, $|D|=4$ and $\adim_4(J)=13$.
+The pairs $A_x$ for $x\in D$ partition $S$. The four nonempty sets
+$B_x\setminus S$ must be disjoint as well. A common vertex of two
+such sets would serve both, leaving at most two further choices.
+This would give a generator of $J$ of size at most $8+1+3=12$.
+Since $|V\setminus S|=4$, each set is a singleton. This proves (2).
+
+Now assume (2) and denote its generator by $S$. Call the indicated
+vertices \emph{centres}. Each centre has degree nine. For a noncentre
+$y$ in the triple $B_x$ of centre $x$, both $x$ and $y$ lie in
+$B_y\cap B_x$, by symmetry of nonadjacency. If $|B_y|\le3$, then
+\[
+ |S\cap(B_x\cup B_y)|\le |S\cap B_x|+|B_y\setminus B_x|\le2+1=3.
+\]
+Every distinguisher of $x,y$ in $S$ lies in this union, a contradiction.
+Thus $|B_y|\ge4$. This identifies the centres by degree and proves
+uniqueness of the partition.
+
+All $B_v$ have size at least three, so the full vertex set of $J$ is a generator
+by the join identities and the generator property of $S$. For a centre
+$x$, the pair $z,x$ has exactly four distinguishers, namely $z$ and
+the triple $B_x$. All four are forced. The triples cover $V(H)$,
+so $\adim_4(J)=13>8+4\ge\adim_4(H)+4$. This proves (1).
+The forward argument applies to any basis, and uniqueness gives
+the same triples each time.
+\end{proof}
+
+\begin{corollary}\label{shape}
+Let $H$ be a finite simple graph on twelve vertices whose join $K_1+H$
+with one new universal vertex admits a $4$-adjacency generator and
+increases the minimum size of such a generator by more than four.
+Then the degree-nine vertices form a clique of size four, and their
+open neighbourhoods in the complement of $H$ partition the other eight
+vertices into pairs. Two such graphs are isomorphic exactly when the
+induced graphs on the other eight vertices admit an isomorphism
+that maps pairs to pairs.
+\end{corollary}
+
+\begin{proof}
+Each centre misses precisely the two other vertices in its triple.
+An isomorphism preserves degree, hence also the pairs. Conversely,
+a map of the indicated kind extends by sending each centre to the
+centre of the image pair. This preserves all edges incident with centres.
+\end{proof}
+
+\newpage
+\section{Counting the smallest counterexamples}
+
+\begin{theorem}\label{count}
+Up to isomorphism, exactly $96$ finite simple graphs $H$ of order
+twelve have a join $K_1+H$ with one new universal vertex that admits
+a $4$-adjacency generator and increases the minimum size of such a
+generator by more than four. Of these graphs, $94$ have one minimum
+$4$-adjacency generator, one has two and one has five.
+\end{theorem}
+
+\begin{proof}[Proof by finite enumeration]
+Fix four rows, each with one centre and two other vertices.
+By Corollary~\ref{shape} only the $\binom82=28$ possible edges
+among the eight noncentres are free. The group of row permutations
+and independent swaps within the four pairs has order $4!\,2^4=384$.
+Its orbits on the admissible edge sets are precisely the isomorphism classes.
+
+By Proposition~\ref{partition} a basis omits one vertex in each row.
+Up to the group action we can prescribe the basis by choosing a number
+$m$ from zero to four. In the first $m$ rows omit the second noncentre
+and in the remaining rows omit the centre. Indeed we can put the rows
+containing a selected centre first and swap each pair as necessary.
+
+For each vertex form the word of its eight adjacency distances to
+the selected vertices in a fixed order. The generator condition says
+that any two words differ in at least four coordinates. Centre words are fixed and any two differ in exactly
+four places, the two selected vertices in each of their rows.
+For each noncentre try both $1$ and $2$ in every undetermined position,
+retaining words differing from each centre word in at least four places.
+Choose these words successively, enforcing the same distance test
+against all earlier words and symmetry wherever an edge occurs twice.
+Finally choose freely the edges between omitted noncentres. This
+exhausts the graphs because these last edges occur in no word, and
+every accepted choice satisfies all generator constraints.
+
+For $m=0,1,2,3,4$ the respective counts are $14\,392,88,0,0,0$.
+For each accepted edge set take its least binary mask under the full
+group, forgetting the prescribed basis. Equal minima are equivalent
+to membership in the same orbit. This gives $96$ distinct minima.
+Testing every eight-element subset on each representative gives the
+stated basis counts.
+\end{proof}
+
+\paragraph{Verification.}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/27925aa094ab40ccf8220b9c1bb989aa77e06c17/D5/S3/Combinatorics/Graph/Distances/JoinAdjacencyDimension.lean}{\nolinkurl{adim_join_four_additive_of_card_le_eleven}}
+proves the bound through order eleven for feasible joins.
+In \href{https://github.com/the-omega-institute/trureturing/blob/27925aa094ab40ccf8220b9c1bb989aa77e06c17/D5/S3/Combinatorics/Graph/Distances/JoinAdjacencyDimensionMinimum.lean}{\nolinkurl{JoinAdjacencyDimensionMinimum.lean}},
+\nolinkurl{H44_adim} and \nolinkurl{H44_join_adim} give $8$ and $13$,
+and \nolinkurl{least_counterexample_order_four} proves Theorem~\ref{main}.
+Proposition~\ref{partition} and Corollary~\ref{shape} have written proofs.
+The accompanying \nolinkurl{classify.py} implements Theorem~\ref{count},
+\nolinkurl{direct.c} checks its candidate sets by scanning all $2^{28}$
+edge patterns, and \nolinkurl{example.py} checks the dimensions of $H_{4,4}$ and its join.
+
+\begin{thebibliography}{9}
+\bibitem{EM} Alejandro Estrada Moreno,
+\href{https://webs-deim.urv.cat/~discrete-math/RGoDM/Thesis/Thesis_digital_Version_Alejandro_Estrada-Moreno.pdf}{\emph{On the $(k,t)$-metric dimension of a graph}},
+doctoral thesis, Universitat Rovira i Virgili (2016).
+\bibitem{ERR} A. Estrada-Moreno, Y. Ram\'irez-Cruz and J. A.
+Rodr\'iguez-Vel\'azquez, \emph{On the adjacency dimension of graphs},
+\href{https://doi.org/10.2298/AADM151109022E}{Appl. Anal. Discrete Math.
+\textbf{10} (2016), 102--127}. Locators refer to
+\href{https://arxiv.org/pdf/1501.04647v2}{arXiv:1501.04647v2} (2015).
+\bibitem{KHH} Murad ul Islam Khan, Sakander Hayat and Ghulam Haidar,
+\emph{The $k$-metric dimension of joins and lexicographic products of graphs},
+\href{https://arxiv.org/pdf/2612.29991v1}{arXiv:2612.29991v1} (2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

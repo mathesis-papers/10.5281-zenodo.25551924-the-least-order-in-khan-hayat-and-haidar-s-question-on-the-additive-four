@@ -1,0 +1,160 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:least-order-additive-four-joins:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "27925aa094ab40ccf8220b9c1bb989aa77e06c17",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/27925aa094ab40ccf8220b9c1bb989aa77e06c17/D5/S3/Combinatorics/Graph/Distances/JoinAdjacencyDimensionMinimum.lean"
+      },
+      "lineage": "collected:least-order-additive-four-joins:s1",
+      "macros": {
+        "\\adim": "\\operatorname{adim}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "least-order-additive-four-joins",
+      "scope": "in_scope",
+      "statement": "Among nonempty finite simple graphs $H$ for which the join $K_1+H$\nwith one new universal vertex admits a $4$-adjacency generator and\n$\\adim_4(K_1+H)>\\adim_4(H)+4$, the least order of $H$ is twelve.\nHere $\\adim_4$ is the minimum size of a $4$-adjacency generator.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The least order in Khan, Hayat and Haidar's question on the additive four bound for joins",
+      "toolchain": null,
+      "version": 2,
+      "work": "least-order-additive-four-joins"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:least-order-additive-four-joins:2:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "27925aa094ab40ccf8220b9c1bb989aa77e06c17",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/27925aa094ab40ccf8220b9c1bb989aa77e06c17/D5/S3/Combinatorics/Graph/Distances/JoinAdjacencyDimensionMinimum.lean"
+      },
+      "lineage": "collected:least-order-additive-four-joins:s2",
+      "macros": {
+        "\\adim": "\\operatorname{adim}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "least-order-additive-four-joins",
+      "scope": "in_scope",
+      "statement": "Let $H$ be a finite simple graph on twelve vertices and $J=K_1+H$\nits join with one new universal vertex. Write $\\adim_4$ for minimum\n$4$-adjacency generator size. The following are equivalent.\n\\begin{enumerate}\n\\item $J$ admits a $4$-adjacency generator and\n$\\adim_4(J)>\\adim_4(H)+4$.\n\\item There are four vertices $x$ whose sets $B_x=V(H)\\setminus N_H(x)$,\nwhere $N_H(x)$ is the open neighbourhood, partition $V(H)$ into triples,\nand a $4$-adjacency generator of $H$ meeting each triple in two vertices.\n\\end{enumerate}\nIn this case the dimensions of $H$ and $J$ are $8$ and $13$.\nThe four indicated vertices are exactly the vertices of degree nine,\nso the partition is unique. Every minimum $4$-adjacency generator of\n$H$ meets each triple in two vertices.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The least order in Khan, Hayat and Haidar's question on the additive four bound for joins",
+      "toolchain": null,
+      "version": 2,
+      "work": "least-order-additive-four-joins"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:least-order-additive-four-joins:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "27925aa094ab40ccf8220b9c1bb989aa77e06c17",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/27925aa094ab40ccf8220b9c1bb989aa77e06c17/D5/S3/Combinatorics/Graph/Distances/JoinAdjacencyDimensionMinimum.lean"
+      },
+      "lineage": "collected:least-order-additive-four-joins:s3",
+      "macros": {
+        "\\adim": "\\operatorname{adim}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "least-order-additive-four-joins",
+      "scope": "in_scope",
+      "statement": "Let $H$ be a finite simple graph on twelve vertices whose join $K_1+H$\nwith one new universal vertex admits a $4$-adjacency generator and\nincreases the minimum size of such a generator by more than four.\nThen the degree-nine vertices form a clique of size four, and their\nopen neighbourhoods in the complement of $H$ partition the other eight\nvertices into pairs. Two such graphs are isomorphic exactly when the\ninduced graphs on the other eight vertices admit an isomorphism\nthat maps pairs to pairs.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The least order in Khan, Hayat and Haidar's question on the additive four bound for joins",
+      "toolchain": null,
+      "version": 2,
+      "work": "least-order-additive-four-joins"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:least-order-additive-four-joins:2:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "27925aa094ab40ccf8220b9c1bb989aa77e06c17",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/27925aa094ab40ccf8220b9c1bb989aa77e06c17/D5/S3/Combinatorics/Graph/Distances/JoinAdjacencyDimensionMinimum.lean"
+      },
+      "lineage": "collected:least-order-additive-four-joins:s4",
+      "macros": {
+        "\\adim": "\\operatorname{adim}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "least-order-additive-four-joins",
+      "scope": "in_scope",
+      "statement": "Up to isomorphism, exactly $96$ finite simple graphs $H$ of order\ntwelve have a join $K_1+H$ with one new universal vertex that admits\na $4$-adjacency generator and increases the minimum size of such a\ngenerator by more than four. Of these graphs, $94$ have one minimum\n$4$-adjacency generator, one has two and one has five.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The least order in Khan, Hayat and Haidar's question on the additive four bound for joins",
+      "toolchain": null,
+      "version": 2,
+      "work": "least-order-additive-four-joins"
+    }
+  ]
+}
